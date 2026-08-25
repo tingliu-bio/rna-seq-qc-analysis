@@ -24,7 +24,7 @@ library(stringr)
 
 #setwd("/cluster/projects/kridelgroup/HDAC3i_screen_project/Bioinformatics/RNAseq/STAR/log_final_out")
 #setwd("/cluster/projects/kridelgroup/RNAseq_cell_lines/201211_A00827_0239_BHW7M7DRXX_Kridel_Michael_Karin/STAR_out/log_final_out")
-setwd("/cluster/projects/kridelgroup/Noorhan/RNA-seq/batch2_rawdata_output_May_2025/STAR_out/log_final_out")
+setwd("/STAR_out/log_final_out")
 #setwd("/cluster/projects/kridelgroup/Noorhan/RNA-seq/STAR_out/log_final_out")
 #----------------------------------------------------------------------------------
 #DATA
